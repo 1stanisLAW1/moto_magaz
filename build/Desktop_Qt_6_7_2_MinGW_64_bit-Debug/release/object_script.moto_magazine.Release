@@ -1,0 +1,14 @@
+release/admin_win.o
+release/filtr_class.o
+release/for_employees.o
+release/info_class.o
+release/main.o
+release/mainwindow.o
+release/registration_wind.o
+release/set_style_for_widget.o
+release/work_db.o
+release/work_file.o
+release/moc_admin_win.o
+release/moc_for_employees.o
+release/moc_mainwindow.o
+release/moc_registration_wind.o

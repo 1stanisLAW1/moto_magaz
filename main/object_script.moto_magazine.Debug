@@ -1,0 +1,14 @@
+debug/admin_win.o
+debug/filtr_class.o
+debug/for_employees.o
+debug/info_class.o
+debug/main.o
+debug/mainwindow.o
+debug/registration_wind.o
+debug/set_style_for_widget.o
+debug/work_db.o
+debug/work_file.o
+debug/moc_admin_win.o
+debug/moc_for_employees.o
+debug/moc_mainwindow.o
+debug/moc_registration_wind.o
